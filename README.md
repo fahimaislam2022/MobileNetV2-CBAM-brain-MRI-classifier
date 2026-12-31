@@ -1,5 +1,12 @@
 # MobileNetV2 + CBAM Brain MRI Classifier
 
+## 📄 Paper
+
+**CerebriLite-CAM: A Lightweight Interpretable Attention Network for Brain Tumor Classification from MRI**  
+Published in IEEE COMPAS 2026
+
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FCOMPAS72317.2026.11834232-blue)](https://doi.org/10.1109/COMPAS72317.2026.11834232)
+
 ## Overview
 
 This repository implements a **lightweight attention-based deep learning model** for **four-class brain tumor classification** from MRI images using **MobileNetV2** as the backbone architecture enhanced with **Convolutional Block Attention Module (CBAM)**.
